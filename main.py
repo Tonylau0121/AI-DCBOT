@@ -62,7 +62,7 @@ async def on_message(message):
             timeout=30.0
             )
         except Exception as e:
-            answer = "幹我不想處理這個問題怎樣。"
+            answer = "幹我不想處理這個問題怎樣!!!"
             logging.error(f"發生錯誤幹:{e}")
             
         await thinking_msg.edit(content=answer)
